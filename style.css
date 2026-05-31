@@ -990,6 +990,11 @@ background-repeat: no-repeat;
 
   }
 
+  .appt-grid {
+    grid-template-columns: 1fr;
+  }
+
+
 
 
 
@@ -1104,6 +1109,21 @@ background-repeat: no-repeat;
 
   }
 
+
+  .about-grid {
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.about-img-main img {
+  height: 260px;
+}
+
+.about {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
 }
 
 
@@ -1158,6 +1178,14 @@ background-repeat: no-repeat;
     height: 30vh;
 
   
+}
+
+.about-img-main img {
+  height: 200px;
+}
+
+.about-list {
+  grid-template-columns: 1fr;
 }
 
 
